@@ -1,0 +1,1 @@
+{"description":"Calibrated Favorites: diversified favorite-side prediction-market paper bot for predicted.gg","engines":{"node":">=22"},"name":"predicted-predictions-week-01","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","check":"node --check bot.mjs && node --check bind.mjs"},"type":"module","version":"1.0.0"}
